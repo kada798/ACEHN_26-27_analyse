@@ -1,7 +1,6 @@
 # ACEHN_26-27_analyse
 Projets pour le cours de Méthode et outils d'analyse
 
-'''
 classDiagram
     direction TB
 
@@ -36,4 +35,3 @@ classDiagram
     Reponse "1" *-- "1" Profil : contient
     Reponse "1" *-- "1" InventaireTaches : contient
     Reponse "1" *-- "1" TachesComplementaires : contient
-'''
